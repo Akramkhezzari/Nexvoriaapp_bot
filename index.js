@@ -20,7 +20,7 @@ process.on('uncaughtException', (err) => {
 const TOKEN = process.env.BOT_TOKEN;
 const PORT = Number(process.env.PORT) || 3000;
 const RENDER_URL = process.env.RENDER_URL || '';
-const RAW_ALERT_CHANNEL_ID = process.env.ALERT_CHANNEL_ID || '-1005806409976';
+const RAW_ALERT_CHANNEL_ID = process.env.ALERT_CHANNEL_ID || '-1003573066386';
 const WEBHOOK_SECRET =
   process.env.WEBHOOK_SECRET ||
   crypto.createHash('sha256').update(TOKEN || 'fallback').digest('hex').slice(0, 32);
